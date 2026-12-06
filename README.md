@@ -59,6 +59,7 @@ The dev tooling side of AI agents is well-covered. This list focuses on the gap:
 
 ## Curated Collections
 
+- **[SocialMediaScraper Research Skills](https://github.com/aistudio12/socialmediascraper-skills)** — 20 MIT instruction workflows for source-linked public-comment, creator, competitor and campaign research; live data needs customer authorization and prepaid balance. [Setup/docs](https://socialmediascraper.org/docs/) · [Website](https://socialmediascraper.org/). `[claude-code]`
 - **[Awesome Claude Skills (Composio)](https://github.com/ComposioHQ/awesome-claude-skills)** — Covers Document Processing, Business & Marketing, Communication & Writing, Productivity & Organization, Collaboration & Project Management, and 500+ app automations. `[claude-code]` `[any]`
 - **[Awesome Agent Skills (Skillmatic)](https://github.com/skillmatic-ai/awesome-agent-skills)** — Definitive resource across 11 domains. Includes SkillsBench: 86 benchmark tasks for evaluating skill performance across diverse tasks. `[any]`
 - **[1000+ Agentic Skills (Antigravity)](https://github.com/sickn33/antigravity-awesome-skills)** — 1000+ battle-tested, high-performance agentic skills for Claude Code/Cursor. Production-proven skill patterns. `[claude-code]` `[cursor]`
