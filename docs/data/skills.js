@@ -292,7 +292,28 @@ const SKILLS = [
     highlight: true,
     actrun: false,
     badge: "📊 Benchmark"
-  }
+  },
+{
+  "id": "socialmediascraper-research-skills",
+  "name": "SocialMediaScraper Research Skills",
+  "category": "curated",
+  "tags": [
+    "research",
+    "public-comments",
+    "creators",
+    "campaigns",
+    "evidence"
+  ],
+  "description": "20 MIT instruction workflows for source-linked public-comment, creator, competitor and campaign research. Instructions are free; live data requires customer-owned authorization and prepaid balance. Setup: https://socialmediascraper.org/docs/ — website: https://socialmediascraper.org/.",
+  "repo": "https://github.com/aistudio12/socialmediascraper-skills",
+  "stars": null,
+  "harnesses": [
+    "claude-code"
+  ],
+  "highlight": false,
+  "actrun": false,
+  "badge": null
+}
 ];
 
 const CATEGORIES = [
