@@ -1,4 +1,28 @@
 const SKILLS = [
+  {
+    id: "ib-keyan-engine",
+    name: "Feasibility Study Engine",
+    category: "documents",
+    tags: ["feasibility", "investment", "financial-model", "report", "word", "excel"],
+    description: "Drafts feasibility studies aligned to China's NDRC 2023 outline (government 11 / enterprise 10 chapters) with six-table reconciliation, plus an investment-committee memo (DCF, comps, scenarios, sensitivity breakpoints, exit). Outputs Word report, Excel model, and IC one-pager.",
+    repo: "https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-ib-keyan",
+    stars: null,
+    harnesses: ["any"],
+    highlight: false,
+    actrun: true
+  },
+  {
+    id: "bp-elite-kit",
+    name: "Elite Business Plan Kit",
+    category: "documents",
+    tags: ["business-plan", "pitch-deck", "fundraising", "financial-model", "startup"],
+    description: "Full fundraising kit: business plan in three modes (fundraising/loan/internal), 12-slide pitch deck generator, financial model with scenarios, data-room checklist, and 60+ investor Q&A. Keeps BP, deck, and model numbers in sync.",
+    repo: "https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-bp-elite",
+    stars: null,
+    harnesses: ["any"],
+    highlight: false,
+    actrun: true
+  },
   // ─── KNOWLEDGE WORK & PRODUCTIVITY ───────────────────────────────────────
   {
     id: "googleworkspace-cli",
