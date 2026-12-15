@@ -37,6 +37,8 @@ The dev tooling side of AI agents is well-covered. This list focuses on the gap:
 - **[Spreadsheet Skill (xlsx)](https://github.com/anthropics/skills/tree/main/skills/xlsx)** — Spreadsheet manipulation: formulas, charts, pivot tables, data transformations. Official Anthropic reference implementation. `[claude-code]` `[any]`
 - **[EPUB Converter](https://github.com/smerchek/claude-epub-skill)** — Convert Markdown documents and chat summaries into professional EPUB ebook files. `[claude-code]`
 - **[Architecture Diagram Generator](https://github.com/Cocoon-AI/architecture-diagram-generator)** — Generate beautiful dark-themed system architecture diagrams as standalone HTML/SVG files from plain English descriptions. Iterate on components, layouts, and styles. No design skills needed. `[claude-code]` `[claude-ai]` 🎨
+- **[Feasibility Study Engine](https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-ib-keyan)** — Draft NDRC-aligned feasibility studies (government 11 / enterprise 10 chapters) with a six-table investment model, DCF, scenarios, and an investment-committee memo. Word + Excel + IC one-pager. `[any]`
+- **[Elite Business Plan Kit](https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-bp-elite)** — Fundraising kit: BP in three modes, 12-slide pitch deck generator, financial model, data-room checklist, and 60+ investor Q&A. `[any]`
 
 ## Research & Web
 
