@@ -327,5 +327,17 @@ const HARNESSES = [
     highlight: true,
     actrun: true,
     badge: "🎨 Visual"
+  },
+  {
+    id: "leadsets-skills",
+    name: "Leadsets GTM skills",
+    category: "curated",
+    tags: ["curated", "gtm", "sales", "prospecting", "enrichment", "email-verification"],
+    description: "50 MIT-licensed GTM skills for AI agents that build B2B prospect lists, enrich and verify contacts, research accounts and keep CRM records clean, using the Leadsets API and remote MCP server.",
+    repo: "https://github.com/leadsets/leadsets-skills",
+    stars: null,
+    harnesses: ["claude-code", "codex", "cursor", "any"],
+    highlight: false,
+    actrun: false
   }
 ];
