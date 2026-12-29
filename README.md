@@ -64,6 +64,8 @@ The dev tooling side of AI agents is well-covered. This list focuses on the gap:
 - **[1000+ Agentic Skills (Antigravity)](https://github.com/sickn33/antigravity-awesome-skills)** — 1000+ battle-tested, high-performance agentic skills for Claude Code/Cursor. Production-proven skill patterns. `[claude-code]` `[cursor]`
 - **[500 AI Agents Use Cases](https://github.com/ashishpatel26/500-AI-Agents-Projects)** — 500 AI agent use cases across healthcare, finance, education, and retail with open-source implementations. `[any]`
 
+- **[ORCHNES 360](https://github.com/orchnesai/orchnes-360)** — A maintained MIT-licensed collection of 26 Agent Skills, including research, planning, memory and operations workflows. Requires a compatible agent; model providers may charge for inference. `[claude-code]` `[codex]` `[cursor]` `[gemini-cli]`
+
 ## Learning & Benchmarks
 
 - **[AI Agents for Beginners (Microsoft)](https://github.com/microsoft/ai-agents-for-beginners)** — 12-lesson curriculum for building AI agents. Key design patterns, agentic architectures, and practical implementations. `[any]`

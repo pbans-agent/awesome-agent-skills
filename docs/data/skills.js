@@ -113,6 +113,19 @@ const SKILLS = [
     badge: "🏆 Hackathon Winner"
   },
   {
+    id: "orchnes-360",
+    name: "ORCHNES 360",
+    category: "curated",
+    tags: ["collection", "research", "planning", "memory", "operations"],
+    description: "26 MIT-licensed Agent Skills, including research, planning, memory and operations workflows. A compatible AI agent is required; inference costs depend on the provider.",
+    repo: "https://github.com/orchnesai/orchnes-360",
+    stars: null,
+    harnesses: ["claude-code", "codex", "cursor", "gemini-cli"],
+    highlight: false,
+    actrun: false,
+    badge: null
+  },
+  {
     id: "composio-awesome",
     name: "Awesome Claude Skills (Composio)",
     category: "curated",
